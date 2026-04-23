@@ -1,0 +1,19 @@
+{
+  "version": 2,
+  "dgSpecHash": "eFiiYW0HVCA=",
+  "success": true,
+  "projectFilePath": "/Users/sven/claude/CFLT.NET/shared/shared.csproj",
+  "expectedPackageFiles": [
+    "/Users/sven/.nuget/packages/confluent.kafka/2.14.0/confluent.kafka.2.14.0.nupkg.sha512",
+    "/Users/sven/.nuget/packages/librdkafka.redist/2.14.0/librdkafka.redist.2.14.0.nupkg.sha512",
+    "/Users/sven/.nuget/packages/microsoft.extensions.configuration/10.0.7/microsoft.extensions.configuration.10.0.7.nupkg.sha512",
+    "/Users/sven/.nuget/packages/microsoft.extensions.configuration.abstractions/10.0.7/microsoft.extensions.configuration.abstractions.10.0.7.nupkg.sha512",
+    "/Users/sven/.nuget/packages/microsoft.extensions.configuration.fileextensions/10.0.7/microsoft.extensions.configuration.fileextensions.10.0.7.nupkg.sha512",
+    "/Users/sven/.nuget/packages/microsoft.extensions.configuration.ini/10.0.7/microsoft.extensions.configuration.ini.10.0.7.nupkg.sha512",
+    "/Users/sven/.nuget/packages/microsoft.extensions.fileproviders.abstractions/10.0.7/microsoft.extensions.fileproviders.abstractions.10.0.7.nupkg.sha512",
+    "/Users/sven/.nuget/packages/microsoft.extensions.fileproviders.physical/10.0.7/microsoft.extensions.fileproviders.physical.10.0.7.nupkg.sha512",
+    "/Users/sven/.nuget/packages/microsoft.extensions.filesystemglobbing/10.0.7/microsoft.extensions.filesystemglobbing.10.0.7.nupkg.sha512",
+    "/Users/sven/.nuget/packages/microsoft.extensions.primitives/10.0.7/microsoft.extensions.primitives.10.0.7.nupkg.sha512"
+  ],
+  "logs": []
+}

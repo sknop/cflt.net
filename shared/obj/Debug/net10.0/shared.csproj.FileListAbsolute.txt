@@ -1,0 +1,12 @@
+/Users/sven/claude/CFLT.NET/shared/bin/Debug/net10.0/shared.deps.json
+/Users/sven/claude/CFLT.NET/shared/bin/Debug/net10.0/shared.dll
+/Users/sven/claude/CFLT.NET/shared/bin/Debug/net10.0/shared.pdb
+/Users/sven/claude/CFLT.NET/shared/obj/Debug/net10.0/shared.GeneratedMSBuildEditorConfig.editorconfig
+/Users/sven/claude/CFLT.NET/shared/obj/Debug/net10.0/shared.AssemblyInfoInputs.cache
+/Users/sven/claude/CFLT.NET/shared/obj/Debug/net10.0/shared.AssemblyInfo.cs
+/Users/sven/claude/CFLT.NET/shared/obj/Debug/net10.0/shared.csproj.CoreCompileInputs.cache
+/Users/sven/claude/CFLT.NET/shared/obj/Debug/net10.0/shared.dll
+/Users/sven/claude/CFLT.NET/shared/obj/Debug/net10.0/refint/shared.dll
+/Users/sven/claude/CFLT.NET/shared/obj/Debug/net10.0/shared.pdb
+/Users/sven/claude/CFLT.NET/shared/obj/Debug/net10.0/ref/shared.dll
+/Users/sven/claude/CFLT.NET/shared/obj/Debug/net10.0/shared.csproj.AssemblyReference.cache

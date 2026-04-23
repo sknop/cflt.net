@@ -1,0 +1,8 @@
+{
+  "BootstrapServers": "localhost:9092",
+  "SchemaRegistryUrl": "http://localhost:8081",
+  "SecurityProtocol": null,
+  "SaslMechanism": null,
+  "SaslUsername": null,
+  "SaslPassword": null
+}
