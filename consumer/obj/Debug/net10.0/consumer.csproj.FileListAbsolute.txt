@@ -50,3 +50,14 @@
 /Users/sven/claude/CFLT.NET/consumer/bin/Debug/net10.0/runtimes/win-x86/native/vcruntime140.dll
 /Users/sven/claude/CFLT.NET/consumer/bin/Debug/net10.0/runtimes/win-x86/native/zlib1.dll
 /Users/sven/claude/CFLT.NET/consumer/bin/Debug/net10.0/runtimes/win-x86/native/zstd.dll
+/Users/sven/claude/CFLT.NET/consumer/bin/Debug/net10.0/Confluent.SchemaRegistry.dll
+/Users/sven/claude/CFLT.NET/consumer/bin/Debug/net10.0/Confluent.SchemaRegistry.Serdes.Protobuf.dll
+/Users/sven/claude/CFLT.NET/consumer/bin/Debug/net10.0/Google.Protobuf.dll
+/Users/sven/claude/CFLT.NET/consumer/bin/Debug/net10.0/Microsoft.Extensions.Caching.Abstractions.dll
+/Users/sven/claude/CFLT.NET/consumer/bin/Debug/net10.0/Microsoft.Extensions.Caching.Memory.dll
+/Users/sven/claude/CFLT.NET/consumer/bin/Debug/net10.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll
+/Users/sven/claude/CFLT.NET/consumer/bin/Debug/net10.0/Microsoft.Extensions.Logging.Abstractions.dll
+/Users/sven/claude/CFLT.NET/consumer/bin/Debug/net10.0/Microsoft.Extensions.Options.dll
+/Users/sven/claude/CFLT.NET/consumer/bin/Debug/net10.0/Newtonsoft.Json.dll
+/Users/sven/claude/CFLT.NET/consumer/bin/Debug/net10.0/protobuf-net.Core.dll
+/Users/sven/claude/CFLT.NET/consumer/bin/Debug/net10.0/protobuf-net.Reflection.dll

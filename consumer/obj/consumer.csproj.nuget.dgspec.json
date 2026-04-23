@@ -51,6 +51,10 @@
             "Confluent.Kafka": {
               "target": "Package",
               "version": "[2.14.0, )"
+            },
+            "Confluent.SchemaRegistry.Serdes.Protobuf": {
+              "target": "Package",
+              "version": "[2.14.0, )"
             }
           },
           "imports": [
@@ -390,6 +394,19 @@
             "Confluent.Kafka": {
               "target": "Package",
               "version": "[2.14.0, )"
+            },
+            "Confluent.SchemaRegistry": {
+              "target": "Package",
+              "version": "[2.14.0, )"
+            },
+            "Google.Protobuf": {
+              "target": "Package",
+              "version": "[3.27.0, )"
+            },
+            "Grpc.Tools": {
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[2.65.0, )"
             },
             "Microsoft.Extensions.Configuration.Ini": {
               "target": "Package",

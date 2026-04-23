@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "dgSpecHash": "FlLFpOMMbiY=",
+  "success": true,
+  "projectFilePath": "/Users/sven/claude/CFLT.NET/webconsumer/webconsumer.csproj",
+  "expectedPackageFiles": [
+    "/Users/sven/.nuget/packages/confluent.kafka/2.14.0/confluent.kafka.2.14.0.nupkg.sha512",
+    "/Users/sven/.nuget/packages/confluent.schemaregistry/2.14.0/confluent.schemaregistry.2.14.0.nupkg.sha512",
+    "/Users/sven/.nuget/packages/confluent.schemaregistry.serdes.protobuf/2.14.0/confluent.schemaregistry.serdes.protobuf.2.14.0.nupkg.sha512",
+    "/Users/sven/.nuget/packages/google.protobuf/3.27.0/google.protobuf.3.27.0.nupkg.sha512",
+    "/Users/sven/.nuget/packages/librdkafka.redist/2.14.0/librdkafka.redist.2.14.0.nupkg.sha512",
+    "/Users/sven/.nuget/packages/newtonsoft.json/13.0.1/newtonsoft.json.13.0.1.nupkg.sha512",
+    "/Users/sven/.nuget/packages/protobuf-net.core/3.2.12/protobuf-net.core.3.2.12.nupkg.sha512",
+    "/Users/sven/.nuget/packages/protobuf-net.reflection/3.2.12/protobuf-net.reflection.3.2.12.nupkg.sha512"
+  ],
+  "logs": []
+}

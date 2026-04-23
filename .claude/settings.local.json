@@ -1,7 +1,10 @@
 {
   "permissions": {
     "allow": [
-      "Bash(dotnet *)"
+      "Bash(dotnet *)",
+      "Bash(python3 -c \"import json,sys; d=json.load\\(sys.stdin\\); [print\\(k\\) for k in d['libraries'].keys\\(\\) if 'Confluent' in k or 'Protobuf' in k or 'Grpc' in k or 'Google' in k]\")",
+      "Read(//Users/sven/.nuget/packages/confluent.schemaregistry.serdes.protobuf/2.14.0/lib/**)",
+      "Read(//Users/sven/.nuget/packages/confluent.schemaregistry.serdes.protobuf/2.14.0/lib/net8.0/**)"
     ]
   }
 }

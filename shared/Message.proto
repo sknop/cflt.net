@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+package schema;
+
+option csharp_namespace = "shared";
+
+import "google/protobuf/timestamp.proto";
+
+message Message {
+  string text = 1;
+  google.protobuf.Timestamp date = 2;
+}

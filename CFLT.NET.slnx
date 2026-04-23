@@ -1,5 +1,7 @@
 <Solution>
   <Project Path="consumer/consumer.csproj" />
+  <Project Path="messenger/messenger.csproj" />
+  <Project Path="webconsumer/webconsumer.csproj" />
   <Project Path="producer/producer.csproj" />
   <Project Path="shared/shared.csproj" />
 </Solution>

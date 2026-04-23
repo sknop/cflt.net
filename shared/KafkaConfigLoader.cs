@@ -1,19 +1,46 @@
 using Confluent.Kafka;
+using Confluent.SchemaRegistry;
 using Microsoft.Extensions.Configuration;
 
 namespace shared;
 
 public static class KafkaConfigLoader
 {
-    public static ClientConfig Load(string? configFilePath = null)
+    private static IConfiguration LoadIni(string? configFilePath)
     {
-        var path = configFilePath ?? Path.Combine(AppContext.BaseDirectory, "config.ini");
-        if (!Path.IsPathRooted(path))
-            path = Path.Combine(AppContext.BaseDirectory, path);
+        var path = Resolve(configFilePath);
 
-        var configuration = new ConfigurationBuilder()
-            .AddIniFile(path)
+        return new ConfigurationBuilder()
+            .SetBasePath(Path.GetDirectoryName(path)!)
+            .AddIniFile(Path.GetFileName(path))
             .Build();
+    }
+
+    // Walks up from the current directory until the file is found.
+    // dotnet run --project X/ sets CWD to the project directory, so relative
+    // paths like "config.ini" would not resolve to the solution root without this.
+    private static string Resolve(string? configFilePath)
+    {
+        var filename = configFilePath ?? "config.ini";
+
+        if (Path.IsPathRooted(filename))
+            return filename;
+
+        var dir = Directory.GetCurrentDirectory();
+        while (true)
+        {
+            var candidate = Path.Combine(dir, filename);
+            if (File.Exists(candidate)) return candidate;
+            var parent = Path.GetDirectoryName(dir);
+            if (parent == null || parent == dir)
+                return Path.GetFullPath(filename); // not found; let AddIniFile produce the error
+            dir = parent;
+        }
+    }
+
+    public static ClientConfig LoadClientConfig(string? configFilePath = null)
+    {
+        var configuration = LoadIni(configFilePath);
 
         var clientConfig = new ClientConfig
         {
@@ -33,5 +60,11 @@ public static class KafkaConfigLoader
             clientConfig.SaslPassword = configuration["sasl.password"];
 
         return clientConfig;
+    }
+
+    public static SchemaRegistryConfig LoadSchemaRegistryConfig(string? configFilePath = null)
+    {
+        var configuration = LoadIni(configFilePath);
+        return new SchemaRegistryConfig { Url = configuration["schema.registry.url"] };
     }
 }

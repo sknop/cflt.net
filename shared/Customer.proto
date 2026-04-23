@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+package schema;
+
+option csharp_namespace = "shared";
+
+message Customer {
+  int32 customer_id = 1;
+  string first_name = 2;
+  string last_name = 3;
+  string email = 4;
+  string update = 5;
+  int32 age = 6;
+  int32 epoch = 7;
+}
